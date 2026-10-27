@@ -17,7 +17,6 @@ The analysis focuses on:
 The current analysis includes:
 
 - pH
-- Temperature of water
 - Dissolved oxygen, percentage saturation
 - Orthophosphate, reactive as phosphorus
 - Ammoniacal nitrogen as N

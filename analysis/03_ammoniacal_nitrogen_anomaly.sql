@@ -1,7 +1,7 @@
 
-Ammoniacal_nitrogen_anomaly.sql
+# Ammoniacal_nitrogen_anomaly.sql
 
-# Identify the measurements driving the anomaly
+Identify the measurements driving the anomaly
 
 SELECT
     river_stretch,

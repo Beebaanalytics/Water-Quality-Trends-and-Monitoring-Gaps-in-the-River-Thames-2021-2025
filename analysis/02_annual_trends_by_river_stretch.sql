@@ -1,6 +1,6 @@
 
 
-Annual trends by river stretch
+# Annual trends by river stretch
 
     SELECT
     sample_year,

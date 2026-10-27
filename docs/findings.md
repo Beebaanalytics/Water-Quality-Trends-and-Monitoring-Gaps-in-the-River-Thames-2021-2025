@@ -36,7 +36,7 @@ The main observations were:
 
 ### Portfolio Insight
 
-> Dissolved oxygen saturation remained relatively high across the monitored river sections. A temporary reduction occurred at Egham to Teddington in 2023, followed by recovery, while Wallingford to Caversham showed an increase between 2023 and 2025.
+Dissolved oxygen saturation remained relatively high across the monitored river sections. A temporary reduction occurred at Egham to Teddington in 2023, followed by recovery, while Wallingford to Caversham showed an increase between 2023 and 2025.
 
 ### Interpretation Caution
 
@@ -51,11 +51,9 @@ Average orthophosphate concentrations generally declined across most monitored r
 
 The main observations were:
 
-- Cookham to Egham decreased from 0.23 mg/L in 2021 to 0.14 mg/L in 2025.
-- Egham to Teddington decreased from 0.21 mg/L in 2021 to 0.13 mg/L in 2024, before increasing to 0.16 mg/L in 2025.
-- Reading to Cookham remained comparatively stable, ranging from approximately 0.11 to 0.16 mg/L.
-- Wallingford to Caversham decreased to 0.14 mg/L in 2024 but increased to 0.18 mg/L in 2025.
-- The 2025 increases at Egham to Teddington and Wallingford to Caversham warrant continued monitoring.
+Cookham to Egham decreased from 0.23 mg/L in 2021 to 0.14 mg/L in 2025.
+Egham to Teddington decreased from 0.21 mg/L in 2021 to 0.13 mg/L in 2024, before increasing to 0.16 mg/L in 2025.
+Reading to Cookham remained comparatively stable, ranging from approximately 0.11 to 0.16 mg/L. Wallingford to Caversham decreased to 0.14 mg/L in 2024 but increased to 0.18 mg/L in 2025.
 
 ### Portfolio Insight
 
@@ -81,7 +79,7 @@ The overall pattern indicates lower average concentrations during the later year
 
 ### Portfolio Insight
 
-> Ammoniacal nitrogen concentrations declined across the monitored river sections and subsequently remained comparatively low. The largest reduction occurred at Cookham to Egham, while Reading to Cookham and Wallingford to Caversham displayed consistently low annual averages.
+Ammoniacal nitrogen concentrations declined across the monitored river sections and subsequently remained comparatively low. The largest reduction occurred at Cookham to Egham, while Reading to Cookham and Wallingford to Caversham displayed consistently low annual averages.
 
 ### Interpretation Caution
 

@@ -1,18 +1,10 @@
-Annual trends in selected water-quality indicators
+# Annual trends in selected water-quality indicators
 
-Purpose:
 Compare annual average, minimum, maximum and measurement count
 for selected water-quality parameters from 2021 to 2025.
 
-Below-detection treatment:
-Values reported as <x were replaced with x/2 in the cleaned field.
+# Overall annual trends
 
-Important:
-Results are descriptive trends and are not official regulatory
-water-quality classifications.
-*/
-
-overall annual trends
 SELECT
     sample_year,
     parameter_name,
