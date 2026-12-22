@@ -46,11 +46,11 @@ A single sampling event may therefore appear across multiple rows because severa
 
 The four study stretches are classified according to their relative position along the selected River Thames study area.
 
-| River stretch | Analytical classification |
-| Wallingford to Caversham | Upstream |
-| Reading to Cookham | Upper-middle |
-| Cookham to Egham | Lower-middle |
-| Egham to Teddington | Downstream |
+- | River stretch | Analytical classification |
+- | Wallingford to Caversham | Upstream |
+- | Reading to Cookham | Upper-middle |
+- | Cookham to Egham | Lower-middle |
+- | Egham to Teddington | Downstream |
 
 These categories support geographical comparison within the defined study area. They should not be interpreted as classifications of the entire River Thames.
 

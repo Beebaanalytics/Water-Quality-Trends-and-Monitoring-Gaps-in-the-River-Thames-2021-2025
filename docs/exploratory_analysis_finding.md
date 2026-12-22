@@ -12,7 +12,7 @@ The main observations were:
 - Differences between the four river sections were generally small.
 - No consistent upward or downward pattern was observed across the full period.
 
-### Portfolio Insight
+### Insight
 
 pH conditions remained stable across the monitored River Thames sections from 2021 to 2025. Although a small reduction appeared in some sections during 2023, the results do not indicate a sustained change across the study period.
 
@@ -34,7 +34,7 @@ The main observations were:
  Wallingford to Caversham increased from 97.28% in 2023 to 101.31% in 2025.
  The results show annual variation, but no consistent portfolio-wide decline.
 
-### Portfolio Insight
+### Insight
 
 Dissolved oxygen saturation remained relatively high across the monitored river sections. A temporary reduction occurred at Egham to Teddington in 2023, followed by recovery, while Wallingford to Caversham showed an increase between 2023 and 2025.
 
@@ -77,7 +77,7 @@ Reading to Cookham remained comparatively low, with annual averages between appr
 Wallingford to Caversham recorded an average of approximately 0.04 mg/L in the available results from 2023 onwards.
 The overall pattern indicates lower average concentrations during the later years of the study period.
 
-### Portfolio Insight
+### Insight
 
 Ammoniacal nitrogen concentrations declined across the monitored river sections and subsequently remained comparatively low. The largest reduction occurred at Cookham to Egham, while Reading to Cookham and Wallingford to Caversham displayed consistently low annual averages.
 
