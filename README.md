@@ -34,10 +34,7 @@ How did detection limits, missing monitoring periods and unequal record counts a
 
 The analysis covers four sections of the River Thames
 
-Wallingford to Caversham: upstream
-Reading to Cookham: upper-middle
-Cookham to Egham: lower-middle
-Egham to Teddington: downstream
+Wallingford to Caversham: upstream, Reading to Cookham: upper-middle, Cookham to Egham: lower-middle, Egham to Teddington: downstream
 
 This structure allows water-quality conditions to be compared along the selected upstream-to-downstream pathway.
 
@@ -89,14 +86,14 @@ Ammoniacal nitrogen as N
 
 Before interpreting water-quality trends, the combined dataset was reviewed for:
 
-Missing values and duplicate observations
-Invalid or inconsistent dates
-Non-numeric measurement values
-Results below detection limits or above analytical ranges
-Inconsistent units within parameters
-Unexpected or potentially extreme values
-Uneven monitoring coverage across river stretches and years
-Differences in parameter availability and sampling frequency
+Missing values and duplicate observations,
+Invalid or inconsistent dates,
+Non-numeric measurement values,
+Results below detection limits or above analytical ranges,
+Inconsistent units within parameters,
+Unexpected or potentially extreme values,
+Uneven monitoring coverage across river stretches and years,
+Differences in parameter availability and sampling frequency,
 
 Results reported below detection limits were retained using half the stated detection limit. Results above analytical ranges were retained as flagged boundary values.
 
@@ -110,8 +107,8 @@ To preserve this information:
 
 The original reported value was retained in `measurement_value`.
 A numeric analysis value was stored in `measurement_value_cleaned`.
-`below_detection_limit` identifies values reported below a stated limit.
-`above_detection_limit` identifies values reported above a stated limit.
+`Below_detection_limit` identifies values reported below a stated limit.
+`Above_detection_limit` identifies values reported above a stated limit.
 
 Detection-limit records were therefore not treated automatically as missing values. They were retained with separate flags so that their treatment remains visible during analysis.
 
@@ -152,11 +149,11 @@ A two-page interactive dashboard was developed in Looker Studio to communicate t
 
 # Page 1: Executive Summary
 The executive-summary page presents the project objective, key findings, conclusions and monitoring recommendations.
-![Executive summary](visuals/data-quality-report.xlsx/executive_summary.png)
+![Executive summary](visuals/data-quality-report.xlsx/executive_summary.png.png)
 
 # Page 2: Interactive Analysis
 The interactive-analysis page allows users to filter the results by year, river stretch and parameter. It includes annual trends, river-stretch comparisons, measurement counts and monitoring-coverage information.
-![Interactive Analysis](visuals/data-quality-report.xlsx/interactive_analysis.png)
+![Interactive Analysis](visuals/data-quality-report.xlsx/interactive_analysis.png.png)
 
 # Repository Structure
 ```text
