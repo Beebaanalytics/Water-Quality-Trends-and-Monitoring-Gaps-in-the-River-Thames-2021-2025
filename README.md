@@ -4,9 +4,10 @@
 
 This portfolio project examines water-quality conditions across selected stretches of the River Thames using monitoring data from the Environment Agency.
 
-The analysis investigates how key water-quality indicators changed over time and differed between river stretches. It focuses on ammoniacal nitrogen, reactive orthophosphate, dissolved oxygen saturation and pH, with water temperature used as a supporting example of incomplete seasonal monitoring.
+The analysis investigates how key water-quality indicators changed over time and differed between river stretches. 
+It focuses on ammoniacal nitrogen, reactive orthophosphate, dissolved oxygen saturation and pH, with water temperature used as a supporting example of incomplete seasonal monitoring.
 
-The project demonstrates an end-to-end environmental data-analysis workflow using Excel, SQL and Looker Studio. This includes data preparation, exploratory analysis, temporal and geographical comparisons, anomaly investigation and the communication of reproducible findings.
+The project demonstrates an end-to-end environmental data-analysis workflow using Excel, SQL and Looker Studio. This includes data preparation, exploratory analysis, anomaly investigation and the communication of reproducible findings.
 
 # The analysis is intended as a descriptive screening exercise and does not represent an official regulatory water-quality classification.
 
@@ -31,11 +32,12 @@ How did detection limits, missing monitoring periods and unequal record counts a
 
 # Study Area
 
-The analysis covers four sections of the River Thames:
+The analysis covers four sections of the River Thames
+
 Wallingford to Caversham: upstream
 Reading to Cookham: upper-middle
 Cookham to Egham: lower-middle
-Egham to Teddington:  downstream
+Egham to Teddington: downstream
 
 This structure allows water-quality conditions to be compared along the selected upstream-to-downstream pathway.
 
@@ -51,10 +53,10 @@ The source data include observations collected at monitoring sites along selecte
 **Geographical coverage:** Selected River Thames monitoring locations between     Wallingford and Teddington
 **Analysis period:** 2021–2025
 **Sample material:** River or running surface water
-**Raw data location:** [data/raw/](../raw)
-**Processed data location:** [data/processed/](../processed)
+**Raw data location:** [data/raw/](data/raw)
+**Processed data location:** [data/processed/](data/processed)
 
-The original source files are preserved unchanged in the local [data/raw/](../raw) directory. The public repository does not include all raw files because of their volume and to avoid unnecessary duplication of the source data.
+The original source files are preserved unchanged in the local [data/raw/](data/raw) directory. The public repository does not include all raw files because of their volume and to avoid unnecessary duplication of the source data.
 
 # Data Preparation and Cleaning
 
